@@ -1,0 +1,32 @@
+# CodeOrbit Tech – Task 1
+## Data Cleaning Project Report
+
+**Internship:** Data Analyst Internship – Batch 4
+
+**Organization:** CodeOrbit Tech
+
+**Tools:** Python, Pandas, NumPy
+
+### Project Overview
+The objective of this project was to clean a raw sales dataset and improve its data quality using Python.
+
+### Cleaning Operations
+1. Identified missing values.
+2. Removed duplicate records.
+3. Filled missing customer names with Unknown.
+4. Replaced missing quantities and unit prices using median values.
+5. Replaced missing city values with Unknown.
+6. Removed unwanted spaces.
+7. Standardized text formatting.
+
+### Final Results
+
+- Original Records: 15
+- Cleaned Records: 14
+- Duplicate Records Removed: 1
+- Remaining Missing Values: 0
+- Remaining Duplicate Records: 0
+- Total Columns: 7
+
+### Conclusion
+The sales dataset was successfully cleaned using Python and Pandas. The cleaned dataset contains no missing values or duplicate records and is ready for further analysis.
