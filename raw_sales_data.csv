@@ -1,0 +1,17 @@
+
+Order_ID,Customer_Name,Product,Category,Quantity,Unit_Price,City
+101,Rahul Sharma,Laptop,Electronics,2,45000,Pune
+102,Priya Patil,Mobile,Electronics,1,20000,Mumbai
+103,Amit Kumar,Chair,Furniture,4,2500,Pune
+104,,Table,Furniture,2,5000,Nashik
+105, Sneha Patil ,Mobile,Electronics,2,20000,Mumbai
+106,Rohan Singh,Laptop,Electronics,,45000,Pune
+107,Pooja Sharma,Desk,Furniture,3,7000,Pune
+108,Vikas Gupta,Mobile,Electronics,2,20000,
+109,Rahul Sharma,Laptop,Electronics,2,45000,Pune
+109,Rahul Sharma,Laptop,Electronics,2,45000,Pune
+110,Neha Joshi,Chair,Furniture,5,2500,Nashik
+111,Arjun Mehta,Mobile,electronics,1,20000,Mumbai
+112,Kavita Rao,Table,Furniture,2,,Pune
+113,Meera Shah,Laptop,Electronics,1,45000,Mumbai
+114,Ankit Verma,Desk,Furniture,2,7000,Pune
